@@ -7,6 +7,8 @@ ogp: 'ogp-big.webp'
 changelog:
   - summary: 記事作成
     date: "2026-12-31T14:31:54.501188965+09:00[Asia/Tokyo]"
+  - summary: 写真が横になってたので直した
+    date: "2026-12-31T17:48:00.000000000+09:00[Asia/Tokyo]"
 ---
 
 <!-- titleは自動で入る -->
